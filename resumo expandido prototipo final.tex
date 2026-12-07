@@ -1,0 +1,122 @@
+\documentclass[a4paper, 11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage[brazil]{babel}
+\usepackage{indentfirst}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{helvet}
+\usepackage{sectsty}
+\usepackage{parskip}
+\usepackage{hyperref}
+
+% Margens: Superior e Esquerda 3 cm; Direita e Inferior 2 cm
+\geometry{
+    a4paper,
+    top=3cm,
+    bottom=2cm,
+    left=3cm,
+    right=2cm,
+}
+
+% Fonte e espaçamento
+\renewcommand{\familydefault}{\sfdefault} % Fonte Arial
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\onehalfspacing
+
+\sectionfont{\fontsize{11}{15}\selectfont}
+\pagestyle{plain}
+
+\begin{document}
+
+\begin{center}
+    \textbf{PRÁTICAS DE VIVÊNCIAS INTERDISCIPLINARES} \\
+    \textbf{DESENVOLVIMENTO FRONTEND DE UM E-COMMERCE PARA O COMÉRCIO DE AERONAVES AGRÍCOLAS (DRONES)}
+\end{center}
+
+\begin{center}
+    Arthur Rios Domingos\footnote{Estudante do curso de Análise e Desenvolvimento de Sistemas da Faculdade Uniguaçu de Foz do Iguaçu},
+    Jhonatan Vogt Schimanski\footnotemark[1],
+   João Vitor Moscon De Matos\footnotemark[1],
+   Vitor Daniel Lacerda Eichenberg\footnotemark[1],
+    Bruno Luiz Schuster Rech\footnotemark[2]
+\end{center}
+\footnotetext[2]{Docente do curso de Análise e Desenvolvimento de Sistemas da Faculdade Uniguaçu de Foz do Iguaçu}
+
+\section*{INTRODUÇÃO}
+
+Com a evolução contínua da internet e das tecnologias digitais nas últimas décadas, observou-se uma profunda transformação nas relações comerciais, tornando os canais virtuais indispensáveis para atender às demandas de consumidores que buscam praticidade e acesso rápido a informações.
+
+Nesse cenário, o comércio digital se consolida como uma ferramenta estratégica, na qual a apresentação visual e a interatividade atuam diretamente na atração e na permanência do cliente na plataforma digital. Segundo Pinho, Carvalho e Ramos (2021), o \textit{e-commerce} contribui para o desenvolvimento do comércio varejista ao ampliar o alcance das empresas e facilitar o acesso do consumidor a informações sobre produtos e serviços. Para que uma loja virtual alcance esse impacto positivo, a construção de sua camada visual exige cuidados de design, facilidade de uso e adaptabilidade a diferentes telas, tornando o desenvolvimento \textit{front-end} uma etapa importante para proporcionar uma experiência fluida e agradável ao usuário. Nesse sentido, Moscardo (2016) destaca que a organização visual e a usabilidade são fatores determinantes para a confiança do consumidor em uma loja virtual.
+
+No segmento de equipamentos tecnológicos de alto valor agregado, como os drones, que demandam a exibição clara de especificações técnicas, imagens detalhadas e categorias bem estruturadas, uma interface confusa ou pouco intuitiva pode comprometer o interesse do consumidor. Diante desse contexto, surge o seguinte problema de pesquisa: como o desenvolvimento de uma interface \textit{front-end} intuitiva e responsiva pode otimizar a experiência de navegação e a apresentação de produtos em um \textit{e-commerce} de drones?
+
+Para responder a essa questão, o principal objetivo deste trabalho é desenvolver a interface \textit{front-end} de uma loja virtual voltada para a venda de drones e acessórios, aplicando tecnologias fundamentais da \textit{web} para estruturar um ambiente visual organizado, esteticamente agradável e adaptável a múltiplos dispositivos.
+
+\section{OBJETIVOS}
+
+Desenvolver a interface \textit{front-end} de uma loja virtual para exibição e comercialização de drones, aplicando tecnologias \textit{web} para navegação e estruturação.
+
+\subsection*{Objetivos específicos}
+\begin{itemize}
+    \item Estruturar o \textit{layout} visual das páginas principais da loja;
+    \item Exibir as informações, imagens e especificações técnicas dos drones;
+    \item Garantir a responsividade e adaptação da interface para diferentes tamanhos de tela (desktop, tablet e mobile), validada por testes práticos.
+\end{itemize}
+
+\section*{METODOLOGIA}
+
+Trata-se de uma pesquisa aplicada, exploratória e descritiva, voltada à criação de uma vitrine virtual de drones agrícolas e acessórios, com foco na apresentação de informações técnicas e contato para orçamento.
+
+O projeto foi desenvolvido a partir de uma demanda real de uma empresa do segmento de drones agrícolas, localizada em Itaipulândia -- PR. Inicialmente, foram realizadas três reuniões com o solicitante para o levantamento de requisitos, com o objetivo de compreender as necessidades do negócio, o perfil do público-alvo e as funcionalidades essenciais da plataforma. A partir dessas conversas, foram definidos aspectos relacionados à organização dos produtos por linhas e categorias, à apresentação das informações técnicas e à estrutura visual das páginas. Esse processo permitiu estabelecer uma direção para o desenvolvimento, buscando atender às expectativas do solicitante e manter a viabilidade técnica da implementação.
+
+Após a definição dos requisitos, o desenvolvimento foi dividido em quatro etapas: (1) estruturação, com HTML5 para a organização semântica das páginas; (2) estilização, com CSS3 para identidade visual e responsividade; (3) interatividade, com JavaScript para navegação, busca, filtragem por linhas e categorias e recurso de favoritar itens; e (4) ajustes de usabilidade, a partir das observações recebidas nas validações intermediárias com o solicitante. A cada etapa, foram realizados ajustes na disposição dos componentes e na navegação entre as páginas.
+
+Por fim, a interface foi validada por meio de testes práticos em múltiplos dispositivos (desktop, tablet e smartphone), avaliando navegação, legibilidade, \textit{layout} e funcionamento das funções interativas. As inconsistências identificadas foram registradas e corrigidas. A análise dos resultados foi qualitativa, por observação da navegação e registro das inconsistências encontradas durante os testes.
+
+\section*{RESULTADOS E DISCUSSÃO}
+
+Foi desenvolvida uma interface \textit{front-end} funcional, responsiva e interativa para a exibição de drones agrícolas e acessórios, com HTML5, CSS3 e JavaScript. A plataforma conta com filtragem por linhas e categorias, conforme \autoref{fig:inicial} e \autoref{fig:catalogo} --- separando modelos profissionais e intermediários ---, além de busca e recurso de favoritar, facilitando a consulta técnica e a comparação de produtos de alto valor agregado.
+
+A implementação dos filtros por linha de produtos representou uma melhoria importante na organização da plataforma, uma vez que permitiu separar os drones de acordo com suas características e finalidades. Essa divisão contempla modelos intermediários e profissionais, facilitando a identificação de equipamentos que correspondam às diferentes necessidades dos consumidores. Dessa maneira, a disposição dos produtos deixa de ser apenas uma apresentação visual e passa a contribuir diretamente para a localização e comparação dos equipamentos disponíveis.
+
+Outro aspecto relevante foi a implementação dos recursos de busca e favoritação, que ampliam as possibilidades de interação do usuário com a plataforma. A busca permite localizar produtos de maneira mais direta, enquanto a opção de favoritar possibilita destacar equipamentos de interesse para uma consulta posterior. Essas funcionalidades foram desenvolvidas com o objetivo de tornar a navegação mais prática e proporcionar maior organização durante a exploração do catálogo.
+
+Esses resultados dialogam com o que apontam Pinho, Carvalho e Ramos (2021) e Moscardo (2016), ao indicarem que a clareza na apresentação das informações e a facilidade de navegação são fatores decisivos para a permanência do usuário e para a confiança na loja virtual. Os testes práticos permitiram identificar e corrigir pontos de \textit{layout}, navegação e adaptação às telas, confirmando o papel estratégico do \textit{front-end} na apresentação clara e intuitiva de soluções tecnológicas, mesmo sem a conclusão da compra diretamente no site, já que o contato é direcionado para orçamento.
+
+\begin{figure}[h]
+    \centering
+    \caption{Página inicial da loja virtual Foco no Alvo}
+    \label{fig:inicial}
+    \includegraphics[width=0.8\textwidth]{print_pagina_inicial.png}
+    \\ \footnotesize Fonte: Foco no Alvo Uniguaçu (2026)
+\end{figure}
+
+\begin{figure}[h]
+    \centering
+    \caption{Catálogo de Drones Foco no Alvo, aba de busca, filtro de categorias.}
+    \label{fig:catalogo}
+    \includegraphics[width=0.8\textwidth]{print_detalhe_produto.png}
+    \\ \footnotesize Fonte: Foco no Alvo Uniguaçu (2026)
+\end{figure}
+
+\section*{CONSIDERAÇÕES FINAIS}
+
+O projeto possibilitou aplicar na prática os conceitos de desenvolvimento \textit{front-end} com HTML5, CSS3 e JavaScript na construção de uma loja virtual de drones agrícolas e acessórios. Os objetivos foram atingidos com a estruturação das páginas, apresentação de informações técnicas, recursos interativos, responsividade e validação por testes. Conclui-se que uma interface bem estruturada e adaptável é essencial para apresentar equipamentos tecnológicos e apoiar a decisão do consumidor.
+
+Para a empresa parceira, o projeto oferece uma vitrine digital capaz de ampliar seu alcance para além do atendimento presencial. Para a instituição e para a área do curso, demonstra a aplicação prática dos conhecimentos adquiridos na formação. Para os estudantes, contribuiu para o desenvolvimento de habilidades de resolução de problemas, comunicação com um cliente real e trabalho em equipe. Como possibilidade de evolução, a plataforma poderá receber novas funcionalidades, como integração com sistema de orçamento e área administrativa para cadastro de produtos.
+
+\section*{REFERÊNCIAS}
+\begin{flushleft}
+\setlength{\parskip}{12pt}
+\singlespacing
+MOSCARDO, Leonardo Machado. \textbf{Desenvolvimento de uma loja virtual}. 2016. 62 f. Monografia (Graduação em Tecnologia em Análise e Desenvolvimento de Sistemas) -- Faculdade de Tecnologia de Americana, Centro Estadual de Educação Tecnológica Paula Souza, Americana, SP, 2016. Disponível em: \url{https://ric.cps.sp.gov.br/bitstream/123456789/335/1/20161S_MOSCARDOLeonardoMachado_CD2562.pdf}. Acesso em: 20 ago. 2026.
+
+PINHO, Francisco Vinicius Bezerra de; CARVALHO, Sandra Régia Araújo de; RAMOS, Eduardo André de Sousa. \textit{E-commerce} como ferramenta de desenvolvimento no comércio varejista. \textbf{Revista Conexão ComCiência}, v. 1, n. 3, e4927, p. 1-14, 2021. Disponível em: \url{https://revistas.uece.br/index.php/conexaocomciencia/article/view/4927}. Acesso em: 20 ago. 2026.
+\end{flushleft}
+
+\end{document}
